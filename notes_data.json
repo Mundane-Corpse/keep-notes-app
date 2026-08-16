@@ -1,0 +1,117 @@
+{
+  "labels": [
+    "Personal",
+    "Work",
+    "Ideas"
+  ],
+  "notes": [
+    {
+      "id": "52cd9940-1017-47ca-90ed-fb5e8791d40e",
+      "title": "🌟 Welcome to Google Keep in Python!",
+      "content": "Welcome to your personal notes manager built with pure Python & Flet.\n\n• Click anywhere on a note to edit it.\n• Change background colors with the palette.\n• Pin important notes to keep them at the top.\n• Add tags & labels from the navigation drawer.\n• Search anything instantly from the top search bar!",
+      "note_type": "text",
+      "checklist_items": [],
+      "color": "sand",
+      "is_pinned": false,
+      "is_archived": false,
+      "is_trashed": true,
+      "labels": [
+        "Personal"
+      ],
+      "created_at": "2026-08-15T13:27:13.696538",
+      "updated_at": "2026-08-15T13:27:13.696560"
+    },
+    {
+      "id": "7d48cf03-01dd-4b9e-9e6b-e843165875ae",
+      "title": "🛒 Weekend Groceries & Prep",
+      "content": "",
+      "note_type": "checklist",
+      "checklist_items": [
+        {
+          "id": "638ba48e-32cf-4f31-9533-fd655a2b0866",
+          "text": "Organic almond milk",
+          "completed": true
+        },
+        {
+          "id": "1aadee6f-e79d-482e-8d01-6d83d9496ca4",
+          "text": "Fresh avocados & limes",
+          "completed": false
+        },
+        {
+          "id": "3956b1e7-f4dd-4792-9875-36f4536b4891",
+          "text": "Sourdough bread",
+          "completed": false
+        },
+        {
+          "id": "6388219e-68b6-4bfc-8b0c-f6a470f5a4c6",
+          "text": "Greek yogurt",
+          "completed": true
+        },
+        {
+          "id": "1ab5c28d-9373-40e0-b2db-503aca95be36",
+          "text": "Dark roast coffee beans",
+          "completed": false
+        }
+      ],
+      "color": "mint",
+      "is_pinned": false,
+      "is_archived": false,
+      "is_trashed": true,
+      "labels": [
+        "Personal"
+      ],
+      "created_at": "2026-08-15T13:27:13.696594",
+      "updated_at": "2026-08-15T13:27:13.696596"
+    },
+    {
+      "id": "bd48f7c7-b7cd-4a6b-a365-4fbbc4fef052",
+      "title": "💡 Python Project Ideas",
+      "content": "1. Google Keep Desktop / Web App in Flet\n2. Automated File Organizer\n3. Realtime Chat & Webhook Monitor\n4. Personal Finance & Budget Tracker",
+      "note_type": "text",
+      "checklist_items": [],
+      "color": "dusk",
+      "is_pinned": false,
+      "is_archived": false,
+      "is_trashed": false,
+      "labels": [
+        "Work",
+        "Ideas"
+      ],
+      "created_at": "2026-08-15T13:27:13.696601",
+      "updated_at": "2026-08-15T20:13:23.318094"
+    },
+    {
+      "id": "536b0198-2467-4795-a105-0f6fe21d42f1",
+      "title": "📚 Reading List 2026",
+      "content": "",
+      "note_type": "checklist",
+      "checklist_items": [
+        {
+          "id": "3ac990fa-7420-40a1-a3f4-e7989100ab3d",
+          "text": "Designing Data-Intensive Applications",
+          "completed": false
+        },
+        {
+          "id": "6c2e85ef-0b84-4e51-8185-06e493e9c9c8",
+          "text": "Fluent Python (2nd Edition)",
+          "completed": false
+        },
+        {
+          "id": "e4d9b8ea-79d7-4d7d-8526-40f639faa676",
+          "text": "Clean Code & Architecture",
+          "completed": false
+        }
+      ],
+      "color": "blossom",
+      "is_pinned": false,
+      "is_archived": false,
+      "is_trashed": false,
+      "labels": [
+        "Personal",
+        "Ideas"
+      ],
+      "created_at": "2026-08-15T13:27:13.696613",
+      "updated_at": "2026-08-15T20:29:43.607795"
+    }
+  ]
+}
