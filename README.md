@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📝 Google Keep Notes in Pure Python
 
 A Google Keep desktop and web application built with **Pure Python** and **Flet** (Material Design 3).
@@ -65,3 +66,6 @@ keep-notes-app/
 ├── requirements.txt      # Python dependencies
 └── README.md             # Documentation
 ```
+=======
+# keep-notes-app
+>>>>>>> 956431320dc658c8d3acf7cdf75c05ff71cbcdb1
